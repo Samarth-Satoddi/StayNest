@@ -106,8 +106,8 @@
     const el = document.getElementById(containerId);
     if (!el) return;
     const total = segments.reduce((s, x) => s + Number(x.value || 0), 0);
-    const size = 180;
-    const stroke = 24;
+    const size = 152;
+    const stroke = 20;
     const r = (size - stroke) / 2;
     const circ = 2 * Math.PI * r;
     let offset = 0;
@@ -126,17 +126,17 @@
     }
 
     const legend = segments.map(seg => `
-      <div class="d-flex align-items-center justify-content-between small py-1">
-        <span class="d-flex align-items-center gap-2">
-          <span style="width:10px;height:10px;border-radius:3px;background:${seg.color};display:inline-block;"></span>
+      <div class="d-flex align-items-center justify-content-between gap-2 small py-1">
+        <span class="d-flex align-items-center gap-2 text-nowrap">
+          <span style="width:10px;height:10px;border-radius:3px;background:${seg.color};display:inline-block;flex-shrink:0;"></span>
           <span>${seg.label}</span>
         </span>
-        <strong>${seg.value}</strong>
+        <strong class="text-nowrap">${seg.value}</strong>
       </div>
     `).join('');
 
     el.innerHTML = `
-      <div class="d-flex flex-column flex-sm-row align-items-center gap-4">
+      <div class="d-flex flex-column align-items-center gap-3 w-100">
         <div class="position-relative" style="width:${size}px;height:${size}px;flex-shrink:0;">
           <svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">${arcs}</svg>
           <div class="position-absolute top-50 start-50 translate-middle text-center">
@@ -144,7 +144,7 @@
             <div class="text-muted small mt-1">${centerSub}</div>
           </div>
         </div>
-        <div class="flex-grow-1 w-100">${legend}</div>
+        <div class="w-100 px-1">${legend}</div>
       </div>
     `;
   };

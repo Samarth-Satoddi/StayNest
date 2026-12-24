@@ -81,18 +81,8 @@ require __DIR__ . '/../components/head.php';
         </button>
       </form>
 
-      <div class="text-center small text-muted mb-3">
+      <div class="text-center small text-muted">
         New student? <a href="<?= e(url('auth/register.php')) ?>" class="fw-semibold">Create an account</a>
-      </div>
-
-      <!-- Local demo helper box -->
-      <div class="p-3 rounded-4 border small" style="background:var(--sn-surface-alt);border-color:var(--sn-border)!important;">
-        <div class="fw-bold mb-2 d-flex align-items-center gap-1"><i class="bi bi-info-circle text-success"></i> Local Demo Accounts</div>
-        <div class="d-grid gap-1 text-muted" style="font-size:0.78rem;">
-          <div class="d-flex justify-content-between"><span><strong>Student:</strong> student@staynest.edu</span><code>Student@123</code></div>
-          <div class="d-flex justify-content-between"><span><strong>Warden:</strong> warden@staynest.edu</span><code>Warden@123</code></div>
-          <div class="d-flex justify-content-between"><span><strong>Admin:</strong> admin@staynest.edu</span><code>Admin@123</code></div>
-        </div>
       </div>
     </div>
   </div>
