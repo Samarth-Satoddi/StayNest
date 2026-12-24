@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" rx="28" fill="#ECFDF5"/>
+  <circle cx="520" cy="96" r="56" fill="#F59E0B" fill-opacity="0.18"/>
+  <circle cx="520" cy="96" r="30" fill="#F59E0B" fill-opacity="0.35"/>
+  <path d="M0 400C120 375 240 410 380 392C490 378 570 390 640 382V480H0V400Z" fill="#065F46" fill-opacity="0.09"/>
+
+  <!-- Back Building (Block C) -->
+  <rect x="415" y="155" width="160" height="240" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="415" y="155" width="160" height="16" rx="8" fill="#065F46" fill-opacity="0.85"/>
+  <g fill="#D1FAE5">
+    <rect x="438" y="195" width="30" height="32" rx="6"/>
+    <rect x="480" y="195" width="30" height="32" rx="6"/>
+    <rect x="522" y="195" width="30" height="32" rx="6"/>
+    <rect x="438" y="245" width="30" height="32" rx="6"/>
+    <rect x="480" y="245" width="30" height="32" rx="6"/>
+    <rect x="522" y="245" width="30" height="32" rx="6"/>
+    <rect x="438" y="295" width="30" height="32" rx="6"/>
+    <rect x="480" y="295" width="30" height="32" rx="6"/>
+    <rect x="522" y="295" width="30" height="32" rx="6"/>
+  </g>
+  <rect x="480" y="348" width="30" height="47" rx="6" fill="#065F46"/>
+
+  <!-- Main Building (Block A) -->
+  <rect x="115" y="110" width="330" height="290" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M98 122L280 48L462 122" stroke="#065F46" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M115 122H445V146H115V122Z" fill="#065F46"/>
+
+  <!-- Balcony/Floor dividers -->
+  <line x1="130" y1="212" x2="430" y2="212" stroke="#E2E8F0" stroke-width="3"/>
+  <line x1="130" y1="292" x2="430" y2="292" stroke="#E2E8F0" stroke-width="3"/>
+
+  <!-- Windows Floor 3 -->
+  <g>
+    <rect x="148" y="164" width="44" height="38" rx="8" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="1.5"/>
+    <rect x="212" y="164" width="44" height="38" rx="8" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="1.5"/>
+    <rect x="276" y="164" width="44" height="38" rx="8" fill="#F59E0B" fill-opacity="0.28" stroke="#F59E0B" stroke-width="1.5"/>
+    <rect x="340" y="164" width="44" height="38" rx="8" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="1.5"/>
+    <rect x="402" y="164" width="24" height="38" rx="6" fill="#E2E8F0"/>
+  </g>
+  <!-- Windows Floor 2 -->
+  <g>
+    <rect x="148" y="232" width="44" height="44" rx="8" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="1.5"/>
+    <rect x="212" y="232" width="44" height="44" rx="8" fill="#065F46" fill-opacity="0.14" stroke="#065F46" stroke-width="1.5"/>
+    <rect x="276" y="232" width="44" height="44" rx="8" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="1.5"/>
+    <rect x="340" y="232" width="44" height="44" rx="8" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="1.5"/>
+  </g>
+  <!-- Entrance Arch -->
+  <rect x="236" y="320" width="88" height="80" rx="14" fill="#065F46"/>
+  <rect x="248" y="332" width="64" height="68" rx="8" fill="#10B981" fill-opacity="0.3"/>
+  <line x1="280" y1="332" x2="280" y2="400" stroke="#065F46" stroke-width="3"/>
+
+  <!-- Ground Windows -->
+  <rect x="148" y="322" width="56" height="48" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="356" y="322" width="56" height="48" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+
+  <!-- Trees -->
+  <rect x="64" y="346" width="10" height="58" rx="5" fill="#78350F" fill-opacity="0.5"/>
+  <circle cx="69" cy="322" r="32" fill="#10B981"/>
+  <circle cx="52" cy="336" r="20" fill="#065F46"/>
+  <rect x="572" y="352" width="10" height="52" rx="5" fill="#78350F" fill-opacity="0.5"/>
+  <circle cx="577" cy="330" r="28" fill="#065F46"/>
+  <circle cx="592" cy="340" r="18" fill="#10B981"/>
+
+  <!-- Floating Status Cards -->
+  <g filter="url(#shadow)">
+    <rect x="36" y="138" width="154" height="62" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <circle cx="66" cy="169" r="16" fill="#D1FAE5"/>
+    <path d="M59 169L64 174L74 164" stroke="#065F46" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="92" y="156" width="76" height="9" rx="4.5" fill="#0F172A"/>
+    <rect x="92" y="172" width="52" height="7" rx="3.5" fill="#94A3B8"/>
+  </g>
+  <g>
+    <rect x="448" y="294" width="158" height="64" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <circle cx="478" cy="326" r="16" fill="#FEF3C7"/>
+    <rect x="472" y="319" width="12" height="14" rx="3" stroke="#D97706" stroke-width="2"/>
+    <rect x="504" y="313" width="80" height="9" rx="4.5" fill="#0F172A"/>
+    <rect x="504" y="329" width="56" height="7" rx="3.5" fill="#94A3B8"/>
+  </g>
+</svg>

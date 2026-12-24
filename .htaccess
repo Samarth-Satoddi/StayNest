@@ -1,0 +1,9 @@
+# StayNest Apache Configuration
+Options -Indexes
+ErrorDocument 403 /StayNest/403.php
+ErrorDocument 404 /StayNest/404.php
+
+# Protect sensitive config files
+<FilesMatch "^\.env|\.env\.example|staynest\.env">
+    Require all denied
+</FilesMatch>

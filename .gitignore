@@ -1,0 +1,17 @@
+# Environment & Secrets
+.env
+config/.env
+staynest.env
+
+# User-uploaded runtime files (keep .htaccess)
+uploads/avatars/*
+uploads/complaints/*
+uploads/lost_found/*
+!uploads/.htaccess
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
